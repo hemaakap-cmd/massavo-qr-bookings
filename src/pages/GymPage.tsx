@@ -316,12 +316,17 @@ const GymPage = () => {
             <h1 className="font-display text-2xl font-bold text-foreground mb-4">
               {venueError === "QR_REQUIRED" ? t("gymPage.qrRequiredTitle") : t("gymPage.gymNotFound")}
             </h1>
-            {venueError === "QR_REQUIRED" && (
-              <p className="text-muted-foreground mb-6 max-w-md mx-auto">{t("gymPage.qrRequiredText")}</p>
-            )}
-            <Button variant="sage" asChild>
-              <Link to="/cities">{t("gymPage.backToCities")}</Link>
-            </Button>
+            <p className="text-muted-foreground mb-6 max-w-md mx-auto">
+              {venueError === "QR_REQUIRED" ? t("gymPage.qrRequiredText") : t("gymPage.gymNotFoundText")}
+            </p>
+            <div className="flex flex-wrap gap-3 justify-center">
+              <Button variant="sage" asChild>
+                <Link to="/cities">{t("gymPage.backToCities")}</Link>
+              </Button>
+              <Button variant="outline" asChild>
+                <Link to="/home-visit">{t("nav.homeVisit", "Hausbesuch")}</Link>
+              </Button>
+            </div>
           </div>
         </main>
         <Footer />

@@ -130,7 +130,7 @@
     "secondary": "Learn More About Us"
   },
   "footer": {
-    "description": "Premium massage therapy at your local gym. Book your session in seconds with our QR code system.",
+    "description": "Premium massage at your gym, at a partner hotel or as a home visit. Booked online in seconds.",
     "quickLinks": "Quick Links",
     "services": "Services",
     "contact": "Contact",
@@ -361,6 +361,7 @@
   },
   "gymPage": {
     "gymNotFound": "Gym not found",
+    "gymNotFoundText": "This link is invalid or the gym is no longer active. Scan the QR code at the gym again or book a home visit.",
     "backToCities": "Back to Cities",
     "back": "Back",
     "reviews": "reviews",

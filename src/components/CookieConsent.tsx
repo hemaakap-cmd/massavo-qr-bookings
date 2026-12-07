@@ -86,22 +86,22 @@ export const CookieConsent = () => {
       aria-label={c.title}
       className="fixed inset-x-0 bottom-0 z-[1000] p-3 sm:p-4 pointer-events-none"
     >
-      <div className="pointer-events-auto mx-auto max-w-3xl rounded-2xl border border-border bg-card/95 backdrop-blur-md shadow-elegant p-4 sm:p-5">
+      <div className="pointer-events-auto mx-auto max-w-3xl rounded-2xl border border-border bg-card/95 backdrop-blur-md shadow-elegant p-3 sm:p-5">
         <div className="flex items-start gap-3">
           <div className="hidden sm:flex w-10 h-10 rounded-xl bg-primary/10 items-center justify-center shrink-0">
             <Cookie className="w-5 h-5 text-primary" />
           </div>
           <div className="flex-1 min-w-0">
-            <h2 className="font-display text-base sm:text-lg font-semibold text-foreground mb-1">
+            <h2 className="font-display text-sm sm:text-lg font-semibold text-foreground mb-0.5 sm:mb-1">
               {c.title}
             </h2>
-            <p className="text-sm text-muted-foreground leading-relaxed">
+            <p className="text-xs sm:text-sm text-muted-foreground leading-snug sm:leading-relaxed">
               {c.body}{" "}
               <Link to="/privacy-policy" className="text-primary underline underline-offset-2">
                 {c.learn}
               </Link>
             </p>
-            <div className="mt-3 flex flex-wrap gap-2 justify-end">
+            <div className="mt-2 sm:mt-3 flex flex-wrap gap-2 justify-end">
               <Button variant="ghost" size="sm" onClick={() => decide("rejected")}>
                 {c.reject}
               </Button>

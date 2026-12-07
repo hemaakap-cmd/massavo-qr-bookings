@@ -130,7 +130,7 @@
     "secondary": "Mehr über uns"
   },
   "footer": {
-    "description": "Premium Massagetherapie in deinem lokalen Fitnessstudio. Buche deine Sitzung in Sekunden mit unserem QR-Code-System.",
+    "description": "Premium Massage im Fitnessstudio, im Partnerhotel oder als Hausbesuch bei dir zu Hause. In Sekunden online gebucht.",
     "quickLinks": "Schnelllinks",
     "services": "Leistungen",
     "contact": "Kontakt",
@@ -361,6 +361,7 @@
   },
   "gymPage": {
     "gymNotFound": "Fitnessstudio nicht gefunden",
+    "gymNotFoundText": "Dieser Link ist ungültig oder das Studio ist nicht mehr aktiv. Scanne den QR-Code im Studio erneut oder buche einen Hausbesuch.",
     "backToCities": "Zurück zu Städten",
     "back": "Zurück",
     "reviews": "Bewertungen",

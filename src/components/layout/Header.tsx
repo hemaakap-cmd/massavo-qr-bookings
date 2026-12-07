@@ -76,12 +76,12 @@ const Header = forwardRef<HTMLElement>((_, ref) => {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className={`hidden lg:flex items-center ${isRTL ? "gap-3 xl:gap-5" : "gap-6 xl:gap-8"}`}>
+          <nav className={`hidden lg:flex items-center ${isRTL ? "gap-3 xl:gap-5" : "gap-3 xl:gap-5 2xl:gap-7"}`}>
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 to={link.href}
-                className={`font-medium transition-colors duration-200 whitespace-nowrap ${isRTL ? "text-sm" : ""} ${
+                className={`${link.href === "/" ? "hidden 2xl:inline " : ""}font-medium transition-colors duration-200 whitespace-nowrap text-sm xl:text-[15px] ${
                   isActive(link.href)
                     ? "text-primary"
                     : "text-muted-foreground hover:text-foreground"

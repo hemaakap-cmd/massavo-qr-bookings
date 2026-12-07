@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import { SEO } from "@/components/SEO";
 import { useManageBooking } from "@/hooks/useManageBooking";
 import { ManageBookingDetails } from "@/components/manage-booking/ManageBookingDetails";
 import { ManageBookingReschedule } from "@/components/manage-booking/ManageBookingReschedule";
@@ -136,6 +137,7 @@ export default function ManageBooking() {
 function PageShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen flex flex-col bg-background">
+      <SEO title="Buchung verwalten – MASSAVO" description="Verschiebe oder storniere deine MASSAVO Massage-Buchung mit deinem Buchungslink." path="/manage-booking" noindex />
       <Header />
       <main className="flex-1 container max-w-2xl py-24 px-4">
         {children}
